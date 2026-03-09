@@ -128,6 +128,8 @@ python news_fetcher.py
 
 MIT License
 
-## 👥 作者
+## 👤 作者
 
-GORDON
+**3939miku-cpu**
+
+🔗 GitHub: https://github.com/3939miku-cpu/daily-news-aggregator
